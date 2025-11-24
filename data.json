@@ -1,0 +1,5 @@
+[
+    { "category": "Housing", "amount": 1200 },
+    { "category": "Groceries", "amount": 450 },
+    { "category": "Entertainment", "amount": 300 }
+]

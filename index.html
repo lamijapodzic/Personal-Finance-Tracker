@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Finance Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="function.js" defer></script>
+</head>
+<body>
+    <h1>Weather Information</h1>
+    
+    <!-- Form to input the city name -->
+    <input type="text" id="city-name" placeholder="Enter city name">
+    <button onclick="getWeather()">Get Weather</button>
+
+    <!-- Display weather data here -->
+    <div id="weather-info">
+        <p>Enter a city to get weather details.</p>
+    </div>
+    <header class="header">
+        <nav class="navbar">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#finance-tracker">Finance Tracker</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="logo-title-container">
+            <img src="Images\logo.png" alt="Logo" class="logo">             
+            <h1 class="title">Personal Finance Tracker</h1>
+        </div>
+    </header>
+
+
+    
+    <main>
+        <div id="home" class="container">
+            <section class="intro">
+                <h1>Personal Finance Tracker</h1>
+                <p>Welcome to your ultimate tool for managing budgets, tracking expenses, and achieving your savings goals.</p>
+               <!--AJAX-->
+               
+               <div class="ajax-container">
+                <h3>Load Spending History</h3>
+                <button onclick="fetchServerData()">Load Data</button>
+                <div id="ajax-output"></div>
+            </div>
+            
+            <script type="module" src="function.js"></script>
+
+            </section>
+            <section class="quick-links">
+                <a href="#finance-tracker" class="button">Finance Tracker</a>
+            </section>
+            <section id="market-analysis" class="styled-table">
+                <h2>Market Analysis</h2>
+                <table>
+                    <thead>
+                     <tr>
+                        <th>Category</th>
+                        <th>Description</th>
+                    </tr>
+                    </thead>
+                    <tr>
+                        <td>Stock Market Trends</td>
+                        <td>Major indices like the S&P 500 have seen mixed performance recently, reflecting economic uncertainty, inflation concerns, and central bank policies.</td>
+                    </tr>
+                    <tr>
+                        <td>Inflation</td>
+                        <td>Inflation remains elevated, pressuring consumers and businesses, though some signs of moderation are emerging as supply chain issues ease.</td>
+                    </tr>
+                    <tr>
+                        <td>Interest Rates</td>
+                        <td>Central banks are keeping higher interest rates to combat inflation, raising borrowing costs and slowing consumer spending.</td>
+                    </tr>
+                    <tr>
+                        <td>Consumer Behavior</td>
+                        <td>Consumers are focusing on essentials due to inflationary pressures, with decreased discretionary spending in various sectors.</td>
+                    </tr>
+                    <tr>
+                        <td>Global Economy</td>
+                        <td>Growth forecasts for 2024 have been revised down, with economic slowdowns in many regions, especially in Europe and parts of Asia.</td>
+                    </tr>
+                </table>
+            </section>
+            <section id="investment-tips" class="main-content">
+                <h2>Investment Tips</h2>
+                <table class="styled-table">
+                    <thead>
+                        <tr>
+                            <th>Tip</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Diversify Your Portfolio</td>
+                            <td>Spread investments across various asset classes (stocks, bonds, real estate) to reduce risk.</td>
+                        </tr>
+                        <tr>
+                            <td>Focus on Long-Term Goals</td>
+                            <td>Prioritize long-term investment goals over short-term market fluctuations for sustained growth.</td>
+                        </tr>
+                        <tr>
+                            <td>Monitor Market Trends</td>
+                            <td>Stay informed about market trends and economic indicators to make timely and informed investment decisions.</td>
+                        </tr>
+                        <tr>
+                            <td>Consider Dollar-Cost Averaging</td>
+                            <td>Invest a fixed amount regularly to mitigate the impact of market volatility and lower the average cost per share.</td>
+                        </tr>
+                        <tr>
+                            <td>Rebalance Periodically</td>
+                            <td>Review and adjust your portfolio regularly to maintain your desired risk level and align with investment goals.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            <section id="latest-news" class="main-content">
+                <h2>Latest Financial News</h2>
+                <div class="news-container">
+                    <div class="news-item">
+                        <img src="Images\Stock Market Trends.png" alt="Stock Market Trends Image">
+                        <h3>Stock Market Trends</h3>
+                        <p>The S&P 500 and Dow Jones recently closed at record highs, buoyed by positive earnings reports from major banks and easing inflation concerns. Companies like Uber and Fastenal also saw significant stock gains <em>Investopedia</em>.</p>
+                    </div>
+                    <div class="news-item">
+                        <img src="Images\Inflation.png" alt="Inflation & Interest Rates Image">
+                        <h3>Inflation & Interest Rates</h3>
+                        <p>Inflation remains a key issue in many economies. Central banks, including the U.S. Federal Reserve, are keeping interest rates elevated to control inflation, though some signs of moderation are emerging <em>Investopedia, UK Finance</em>.</p>
+                    </div>
+                    <div class="news-item">
+                        <img src="Images\Fraud.png" alt="Fraud & Scams Image">
+                        <h3>Fraud & Scams</h3>
+                        <p>In the UK, over £570 million was stolen in fraud schemes in the first half of 2024, highlighting ongoing risks in the financial sector <em>UK Finance</em>.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <div id="about" class="container-about">
+            <h1>About Us</h1>
+            <h3>Purpose and Benefits</h3>
+            <p>Organizing your finances has never been easier with our Entry Tracker. By maintaining a clear record of your expenses, you can effortlessly monitor your spending habits, identify unnecessary costs, and make informed financial decisions. Our tracker is designed to simplify financial management, ensuring you stay on top of your finances with minimal effort.</p>
+        
+             <h3>Main Features</h3>
+            <ul>
+            <li>Easy entry addition for logging expenses.</li>
+            <li>Search functionality to quickly find specific entries.</li>
+            <li>User-friendly interface for seamless navigation.</li>
+            <li>Real-time updates and display of your financial data.</li>
+            </ul>
+            <h3>User Testimonials</h3>
+            <section >
+                <img src ="Images\user1.png">
+                <blockquote>"The Entry Tracker has transformed how I manage my finances. I can easily track my spending and make better financial choices." - Teacher User</blockquote>
+                <img src="Images\user2.png">
+                <blockquote>"An invaluable tool for anyone looking to stay organized and in control of their budget." - Banker User</blockquote>
+                <img src="Images\user3.png">
+                <blockquote>"Balancing a demanding career and personal finances is no easy task, but the Entry Tracker makes it straightforward and efficient. It's an invaluable tool for professionals" - Lawyer User</blockquote>
+                <img src="Images\user4.png">
+                <blockquote>"As a student, the Entry Tracker has been a game-changer for managing my limited budget. It's easy to use and helps me keep track of every penny" - Student User</blockquote>  
+            </section>
+        
+        
+       
+   
+        
+        </div>
+
+        <div id="finance-tracker" class="container">
+            <h1>Finance Tracker</h1>
+            
+            <!-- Budget Table Section -->
+            <section id="budget-table" class="main-content">
+                <h2>Budget Table</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Category</th>
+                            <th>Planned Budget</th>
+                            <th>Actual Spending</th>
+                            <th>Difference</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Housing</td>
+                            <td><input type="number" id="planned-housing" value="0"></td>
+                            <td><input type="number" id="actual-housing" value="0"></td>
+                            <td id="difference-housing">0</td>
+                        </tr>
+                        <tr>
+                            <td>Groceries</td>
+                            <td><input type="number" id="planned-groceries" value="0"></td>
+                            <td><input type="number" id="actual-groceries" value="0"></td>
+                            <td id="difference-groceries">0</td>
+                        </tr>
+                        <tr>
+                            <td>Entertainment</td>
+                            <td><input type="number" id="planned-entertainment" value="0"></td>
+                            <td><input type="number" id="actual-entertainment" value="0"></td>
+                            <td id="difference-entertainment">0</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <button onclick="calculateDifferences()">Calculate</button>
+            </section>
+            
+               <!-- Expense Log Table Section -->
+               <section id="expense-log" class="main-content">
+                <h2>Expense Log</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Category</th>
+                            <th>Amount</th>
+                            <th>Description</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="expense-log-entries">
+                        <tr>
+                            <td><input type="date"></td>
+                            <td>
+                                <select>
+                                    <option value="Housing">Housing</option>
+                                    <option value="Groceries">Groceries</option>
+                                    <option value="Entertainment">Entertainment</option>
+                                </select>
+                            </td>
+                            <td><input type="number"></td>
+                            <td><input type="text"></td>
+                            <td><button onclick="deleteEntry(this)">Delete</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <button onclick="addEntry()">Add Entry</button>
+            </section>
+            
+        </div>
+
+        <div id="contact" class="container">
+            <h1>Contact</h1>
+            <form class="contact-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+            <div class="faq">
+                <h2>FAQ</h2>
+                <p>Q: How do I use the tracker?</p>
+                <p>A: Simply input your expenses and savings goals, and let the tracker do the rest.</p>
+                <p>Q: Is my data secure?</p>
+                <p>A: Yes, we prioritize your privacy and use encryption to protect your data.</p>
+                <p>Q: Is there a mobile app?</p>
+                <p>A: Currently, we are working on developing a mobile app to enhance your experience.</p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2024 Financial Tracker. All rights reserved.</p>
+    </footer>
+</body>
+</html>

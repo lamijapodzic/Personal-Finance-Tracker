@@ -1,0 +1,18 @@
+# Node modules 
+node_modules/
+
+# Temporary / cache
+*.log
+*.tmp
+.liveserver
+
+# Editor config
+.vscode/
+
+.env
+package-lock.json
+package.json
+# OS-specific files
+.DS_Store
+Thumbs.db
+
